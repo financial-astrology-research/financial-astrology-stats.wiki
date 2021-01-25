@@ -1,0 +1,1 @@
+Welcome to the Financial Astrology Research Group, in this wiki we will share our research outcomes, financial astrology foundations and bibliography of the sources for the different ideas that guides our exploration on this field.
