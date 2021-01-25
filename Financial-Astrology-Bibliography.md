@@ -26,6 +26,6 @@
 * Generational Patterns using Astrology by Edwin Rose
 * Electional Astrology: The Art of Timing by Joann Hampar
 * The Art of Forecasting using Diurnal Charts by Sophia Mason, Kirs Brandt and Jack Cipolla
-* The Lunation Cycle: A Key to the Understanding of Personality
+* The Lunation Cycle: A Key to the Understanding of Personality by Dane Rudhyar
 * Predictive Astrology: The Eagle and the Lark by Bernadette Brady
 * The Sky Watching Trader by Diego Ratti (unlisted from Amazon)
