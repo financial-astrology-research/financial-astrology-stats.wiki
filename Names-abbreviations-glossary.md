@@ -1,4 +1,4 @@
-# Planets abbreviations
+# Planets / Asteroids abbreviations
 
 * MO = Moon (0.07 years)
 * ME = Mercury (0.24 years)
