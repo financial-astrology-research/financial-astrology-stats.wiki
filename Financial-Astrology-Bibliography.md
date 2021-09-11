@@ -33,3 +33,4 @@
 * Techniques of an Astrotrader by Earik Beann
 * The Handbook of Market Esoterica by Earik Beann
 * George Wollsten (Expert Stock and Grain Trader) - George Bayer
+* Basic Astro Tech by Jeanne Long
