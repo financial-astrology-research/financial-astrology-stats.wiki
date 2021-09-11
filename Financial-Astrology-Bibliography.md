@@ -30,3 +30,4 @@
 * Predictive Astrology: The Eagle and the Lark by Bernadette Brady
 * The Sky Watching Trader by Diego Ratti (unlisted from Amazon)
 * Financial Astrology Almanac 2021: Trading & Investing Using the Planets by M.G. Bucholtz
+* Techniques of an Astrotrader by Earik Beann
