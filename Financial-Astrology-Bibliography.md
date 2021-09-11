@@ -32,3 +32,4 @@
 * Financial Astrology Almanac 2021: Trading & Investing Using the Planets by M.G. Bucholtz
 * Techniques of an Astrotrader by Earik Beann
 * The Handbook of Market Esoterica by Earik Beann
+* George Wollsten (Expert Stock and Grain Trader) - George Bayer
