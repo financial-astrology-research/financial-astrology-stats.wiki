@@ -4,7 +4,7 @@
 * Gann’s Scientific Methods Unveiled: Volume 1 by Patrick Mikula
 * Gann’s Scientific Methods Unveiled: Volume 2 by Patrick Mikula
 * McWhirter Theory of Stock Market Forecasting by Louise McWhirter
-* The Key to Speculation on the New York Stock Exchange by Jack Gillen, Kris Brandt and and Jack Cipolla
+* The Key to Speculation on the New York Stock Exchange by Jack Gillen, Kris Brandt and Jack Cipolla
 * Cycles the Science of Prediction by Edward R. Dewey and Edwin F. Dakin
 * Financial Astrology: How to predict the performance of financial markets using classical astrology by Giacomo Albano
 * Financial Astrology by Joan McEvers
@@ -31,3 +31,4 @@
 * The Sky Watching Trader by Diego Ratti (unlisted from Amazon)
 * Financial Astrology Almanac 2021: Trading & Investing Using the Planets by M.G. Bucholtz
 * Techniques of an Astrotrader by Earik Beann
+* The Handbook of Market Esoterica by Earik Beann
