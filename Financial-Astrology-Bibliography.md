@@ -35,3 +35,4 @@
 * George Wollsten (Expert Stock and Grain Trader) by George Bayer
 * Basic Astro Tech by Jeanne Long
 * Rediscovering Gann’s Law of Vibration (The Traders Journal #10) by James Smithson
+* Stock Market Prediction by Donald Bradley
