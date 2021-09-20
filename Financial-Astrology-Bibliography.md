@@ -36,3 +36,4 @@
 * Basic Astro Tech by Jeanne Long
 * Rediscovering Gann’s Law of Vibration (The Traders Journal #10) by James Smithson
 * Stock Market Prediction by Donald Bradley
+* The Law of Vibration: The revelation of William D. Gann by Tony Plummer
